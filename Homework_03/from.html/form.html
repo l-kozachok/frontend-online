@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form.html</title>
+</head>
+<body>
+
+    <h3>form.html</h3>
+
+    <fieldset style="width: 25%;">
+        
+        <h3>Register</h3>
+        <form action="">
+            <label for="sing_in">Username</label>
+            <br><input placeholder="username" type="text" pattern="[A-Za-z0-9]{6,10}" title="6-10 letters or numbers" id="sing_in" name="login" required>
+
+            <br><br><label for="email">Email</label>
+            <br><input placeholder="example@mail.com" type="email" id="email" name="email_com" required>
+
+            <br><br><label for="phone_number">Phone number</label>
+            <br><input placeholder="phone number" type="tel" pattern="[0-9]{10,15}" title="Enter a valid phone number" id="phone_number" name="phone" required>
+
+            <br><br><label for="full_name">Full Name</label>
+            <br><input placeholder="Full Name" type="text" id="full_name" name="full_name">
+
+            <br><br>Your Gender:
+            <br><label for="male">Male</label>
+            <input type="radio" id="male" name="gender" value="male_gender">
+            <label for="female">Female</label>
+            <input type="radio" id="female" name="gender" value="female_gender"> 
+
+            <br><br><label for="age">Date of Birth</label>
+            <br><input type="date" min="1909-08-21" max="2026-10-29" id="age" name="age_date" required>
+            
+            <br><br><label for="password">Password</label>
+            <br><input placeholder="password" type="password" pattern="[A-Za-z0-9]{8,}" title="Minimum 8 characters" id="password" name="password_type" required>
+
+            <br><br><label for="register">Register this new account?</label>
+            <input type="checkbox" id="register" name="register" value="register_account">
+
+            <br><br><input type="button" onclick="alert('Account Registered!')" value="Account Registered!">
+
+            <br><br><input type="submit" value="submit"> 
+            <input type="reset" value="reset">
+        </form>
+    </fieldset>
+
+    <br><fieldset style="width: 25%;">
+        <form action="#">
+        <label for="colortype">Choose a color</label>
+        <input type="color" id="colortype" name="colortype" value="#ffffff">
+        <br><a href="https://code.visualstudio.com/" target="_blank"><img src="images/icon.png" alt="link" width="45" height="45"></a>
+        <br><label for=""></label>
+        <input type="file" id="newfile" name="newfile">
+        <br><br><label for=""></label>
+        <input type="number">
+        <hr>
+        <p><input type="text"size = "2"></p>
+        <p><input type="text"size = "4"></p>
+        <p><input type="text"size = "6"></p>
+        <hr>
+        <input type="range"> 
+        <br><label for="color-select">Type color:</label>
+        <select id="color-select" name="color-select">
+        <option value="blue">blue</option>
+        <option value="yellow">yellow</option>
+        <option value="green">green</option>
+            </select>
+        </form>
+    </fieldset>
+
+</body>
+</html>
+
+
