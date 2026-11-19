@@ -1,0 +1,174 @@
+*{
+    font-family: sans-serif;
+}
+
+
+/* It Takes Two */
+
+h1{
+    color: white;
+    background: rgb(184, 28, 14);
+    width: fit-content;
+    padding: 4px 10px; 
+    border-radius: 10px;
+
+}
+
+
+/* h2 color-left */
+
+.color-left {
+  border-left: 4px solid #af4c63;
+  padding-left: 8px;
+}
+
+
+/* top text */
+
+.text-description,
+.text-gameplay,
+.text-studio {
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+    transition: background-color 0.8s;
+}
+
+.text-description { background-color: #46addd; }
+.text-gameplay    { background-color: #d37261; }
+.text-studio      { background-color: #da8f3a; }
+
+.text-description:hover,
+.text-gameplay:hover,
+.text-studio:hover {
+    background-color: #e8b8da;
+}
+
+
+/* Awards & Recognition (table) */
+
+table {
+    border-collapse: separate;
+    border-spacing: 3px;
+    border: 1px solid rgb(185, 49, 36);
+    border-radius: 10px;   
+    overflow: hidden;
+    background-color: rgba(190, 115, 9, 0.112);
+}
+
+.text-categories {
+    color: rgb(255, 255, 255);
+    background-color: rgb(184, 28, 14);
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.text-ceremonies,
+.text-years {
+    display: inline-block; 
+    color: white;
+    border: 2px solid #338db6;
+    background-color: #1e4151ae;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 2px;
+    
+}
+
+.text-awards {
+    display: inline-block;
+    color: #a9600d;
+    border: 2px solid #da8f3a;
+    background-color: #f0a14546;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 2px;
+}
+
+
+/* Get the Game */
+
+.class-personal_computer,
+.class-consoles {
+    color: black;
+    display: inline-block;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.class-personal_computer {
+    background-color: #4db7e819;
+    border: 2px solid #4db7e868;
+}
+
+.class-consoles {
+    background-color: #fbb46411;
+    border: 2px solid #fbb564;
+}
+
+.class-personal_computer h4,
+.class-consoles h4 {
+    margin: 0 0 12px 0;
+    color: #d37261;
+}
+
+.game-store01,
+.game-store02 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.game-store01:last-child,
+.game-store02:last-child {
+    margin-bottom: 0;
+}
+
+.store-link {
+    display: inline-flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: #625162d5;
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+.class-personal_computer a,
+.class-consoles a {
+    display: inline-flex;
+    align-items: center;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 6px;
+    transition: background-color 0.8s;
+    backface-visibility: hidden;
+}
+
+.class-personal_computer a {
+    background-color: #d37261;
+}
+
+.class-personal_computer a:hover {
+    background-color: #0a98d5d5;
+}
+
+.class-consoles a {
+    background-color: #0a98d5d5;
+}
+
+.class-consoles a:hover {
+    background-color: #d37261;
+}
