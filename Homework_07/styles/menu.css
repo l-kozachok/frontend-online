@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Caveat:wght@400..700&family=Grand+Hotel&family=Story+Script&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f7b3b3;  
+    font-family: "Caveat", cursive;
+    font-weight: 400;
+    font-style: normal;
+}  
+/* body */
+
+
+.container{
+    width: 360px;
+    margin: 100px auto;
+    padding: 56px 24px 91px 24px;
+    border-radius: 24px;
+    background-color: #FFF;
+}
+
+.container img{
+    width: 21px;
+    height: 18px;
+    display: block;
+}
+
+input{
+    width: 312px;
+    height: 44px;
+    padding: 15px 0 15px 14px;
+    border: none;
+    border-radius: 12px;
+    background-color: #EFEFEF;
+    box-shadow: 0 0 4px 0 #0000002e;
+}    
+/* container */
+
+
+button{
+    border: none;
+    background-color: #FFF;
+}
+/* button */
+
+
+.menu-items{
+    padding: 0 4px;
+    margin-top: 29px;
+}
+/* menu-items */
+
+
+.menu-position{
+    margin-right: 24px;
+    display: inline-block;
+}
+
+.menu-position:last-child{margin-right: 0;}
+/* menu-position */
+
+
+.image-position{
+    width: 74px;
+    height: 74px;
+    padding: 18px;
+    border-radius: 12px;
+    background-color: #EFEFEF;
+    transition: 1s;
+ 
+}
+
+.image-position img{
+    width: 37px;
+    height: 37px;
+}
+
+.menu-position:hover .image-position{background-color: #EAE2B7;}
+/* image-position */
+
+
+.position-title{
+    margin: 8px 0 0 0;
+    color: #C4C4C4;
+    text-align: center;
+    transition: 0.5s;
+    
+}
+
+.menu-position:hover .position-title{color: #000000;}
+/* .position-title */
+
+
+
+.container h2{color: #003049;}
+/* container h2 */
+
+
+
+.menu-food{width: 312px;}
+/* menu-food */
+
+
+.burger-position{
+    display: block;
+    width: 312px;
+    height: 88px;
+    margin-bottom: 12px;
+    font-size: 0;
+    background-color: #FFFFFF;
+    border: 1px solid #F0F0F0;
+    border-radius: 10px;
+    box-shadow: 0 0 4px 0 #0000000f;
+    transition: 1s;
+
+}
+
+.burger-position:hover{background-color: #EAE2B7;}
+.burger-position:last-child{margin: 0;}
+/* burger-position */
+
+
+.image-burger{
+    display: inline-block;
+    width: 104px;
+    height: 88px;
+}
+
+.image-big-mac img{
+    width: 60px;
+    height: 68px;
+    margin: 6px 0 13px 16px;
+
+}
+
+.image-kfc-double img{
+    width: 60px;
+    height: 55px;
+    margin: 16px 0 16px 16px;
+
+}
+
+.image-fish-burger img{
+    width: 70px;
+    height: 60px;
+    margin: 18px 0 10px 14px;
+
+}
+/* image-burger */
+
+
+.burger-info{
+    height: 88px;
+    padding-top: 22px;
+    display: inline-block;
+    text-align: left;
+    overflow: hidden;
+
+}
+/* burger-info */
+
+
+.burger-title{
+    margin: 0 0 6px 0;
+    font-weight: 400;
+    font-size: 16px;
+    color: #003049;
+}
+/* burger-title */
+
+
+.burger-price{
+    margin: 0;
+    font-weight: 500;
+    font-size: 14px;
+    color: #D62828;
+}
+/* burger-price */
