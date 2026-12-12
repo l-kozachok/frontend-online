@@ -1,0 +1,123 @@
+*{
+    box-sizing: border-box;
+}
+
+
+body{
+    margin: 0;
+}
+
+
+.container{
+    margin: 20px auto; /* задав сам */
+    position: relative;
+
+    width: 1369px;
+    height: 1323px; 
+    /* width: 1369px; та height: 1323px; задав завдяки тому, що виділив весь контент у Figma */
+}
+
+
+.diia{
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1; /* diia не зможе перекрити speechify-square та speechify-circle, бо її z-index: 1 */
+}
+
+.image-diia{
+    background-color: black;
+    width: 512px;
+    height: 512px;
+    padding: 128px 101px 201px 101px;
+    position: relative;
+}
+.image-diia img{
+    width: 309px;
+    height: 181px;
+}
+/* diia-image */
+
+.diia-flag{
+    width: 80px;
+    height: 60px;
+    top: 343px;
+    left: 216px;
+    position: absolute;
+}
+.diia-blue-flag{
+    height: 50%;
+    background-color: #2137fb;
+    border-radius: 6px 6px 0 0;
+}
+.diia-yellow-flag{
+    height: 50%;
+    background-color: #ffd84b;
+    border-radius: 0 0 6px 6px;
+}
+/* diia flag */
+
+
+.speechify-square{
+    width: 512px;
+    height: 512px;
+    background-color: #ffce22;
+    position: absolute;
+    top: 395px;
+    left: 441px;
+    z-index: 3;  /* перекрив diia та speechify-circle завдяки z-index: 3 */
+}
+/* speechify-square */
+
+.square-blue img{
+    width: 512px;
+    height: 271px;
+    display: block;
+}
+.square-glyph img{
+    width: 400px;
+    height: 227px;
+    top: 144px;
+    left: 55px;
+    position: absolute;
+}
+/* speechify-square images */
+
+
+.speechify-circle{
+    width: 512px;
+    height: 512px;
+    right: 0;
+    bottom: 0;
+    background-color: white;
+    border-style: solid;
+    border-color: #2137fc;
+    border-width: 2px 0 2px 0;
+    box-shadow: 0 4px 4px 0 #00000040;
+    position: absolute;
+    z-index: 2; /* speechify-circle перекриває diia, але не зможе перекрити speechify-square, бо її z-index: 2 */
+}
+/* speechify-circle */
+
+.circle{
+    width: 444px;
+    height: 444px;
+    margin: 34px;   
+    background-color: #ffce22;
+    border-radius: 50%; /* зробив круг завдяки border-radius */
+    position: relative;
+}
+/* circle */
+
+.circle-blue img{
+    width: 444px;
+    height: 233px;
+}
+.circle-glyph img{
+    width: 358px;
+    height: 203px;
+    top: 212px;
+    left: 43px;
+    position: absolute;
+}
+/* circle images */
