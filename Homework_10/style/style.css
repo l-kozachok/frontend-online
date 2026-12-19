@@ -34,7 +34,6 @@ body{
     width: 695px;
     font-size: 20px;
     line-height: 40px;
-    margin: 0; 
 }
 /* text */
 
@@ -92,6 +91,8 @@ body{
 .title-skills{
     font-weight: 400;
     font-size: 16px;
+    line-height: 100%;
+    font-weight: 100;
     color: #4b4f52;
 }
 /* title */
